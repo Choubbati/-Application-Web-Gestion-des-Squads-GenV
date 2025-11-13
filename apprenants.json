@@ -1,0 +1,12 @@
+{
+    "apprenants":[
+        {
+            "nom":"chouaib",
+            "prenom": "loubbati",
+            "email": "choubbati@gmail.com",
+            "age": 30      
+        }
+    ]
+
+    
+}

@@ -1,14 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Application Web  Gestion des Squads GenV </title>
+    <link rel="stylesheet" href="style.css">
+    <title> Application Web Gestion des Squads GenV </title>
 </head>
+
 <body>
-    
+
+    <div id="container" class="container">
+
+    </div>
+    <main>
+        <img src="" alt="">
+        <div class="card-squad">
+            <!-- <div class="squad">
+                <h2>Squad :</h2>
+            </div> -->
 
 
-    <script src="script/script.js"></script>
+        </div>
+        </div>
+
+        <button id="btn-modal">Ajouter un apprenant</button>
+
+        <section>
+            <div class="modal" id="myModal">
+                <div class="modal-content">
+                    <form id="form">
+                        <div class="inf">
+                            <label for="edit-name" class="form-label">Nom</label>
+                            <input type="text" id="nom">
+                        </div>
+
+                        <div class="inf">
+                            <label>prenom</label>
+                            <input type="text" id="prenom">
+                        </div>
+                        <div class="inf">
+                            <label">Email</label>
+                                <input type="Email" id="email">
+                        </div>
+
+                        <div class="inf">
+                            <label>Âge</label>
+                            <input type="number" id="age" required>
+                        </div>
+                        <span class="close">&times;</span>
+                        <button type="submit" class="btn-ajouter">Ajouter</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/script.js"></script>
 </body>
+
 </html>

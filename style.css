@@ -1,0 +1,142 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body{
+    display: flex;
+}
+
+.container{
+    height: 100vh;
+    width: 370px;
+    background-color: blueviolet;
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: aliceblue;
+}
+
+main{
+    height: 100vh;
+    width: 100%;
+    padding: 30px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center; */
+    /* background-color: brown; */
+}
+
+
+#btn-global{
+    background-color: blueviolet;
+    color: aliceblue;
+    padding: 10px;
+    width: fit-content;
+    border: none;
+    border-radius: 30px;
+}
+
+#btn-global:hover{
+    background-color: darkolivegreen;
+
+}
+
+.profil{
+    
+    background-image: url(assets/profile/1.png);
+    background-size: 100%;
+    height: 90px;
+    width:  90px;
+    background-color: brown;
+    border: 1px solid gold;
+    border-radius: 50%;
+}
+#card-squad{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    padding: 40px;
+}
+.squad{
+    text-align: center;
+    width: 00px;
+    height: 250px;
+    border: 1px solid black;
+    border-radius: 20px; 
+ } 
+/* section{
+    width: 100%;
+    height: 100vh;
+    background-color: blueviolet;
+} */
+.cntr{
+    width: 100%;
+
+    display: flex;
+}
+
+.card{
+    background-color: aliceblue;
+    border: 1px solid black;
+    height: 250px;
+    width: 250px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+}
+.card:hover{
+     transform: scale(1.05);
+     box-shadow: 0 0 10px rgb(255, 255, 255);
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-evenly;
+    height: 250px;
+}
+.info span{
+    color: blueviolet;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+.modal{
+    display: none;
+    position: fixed;
+    z-index: 1;
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%; 
+}
+
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
